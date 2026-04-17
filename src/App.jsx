@@ -752,7 +752,7 @@ export default function App() {
               </div>
             </div>
           </div>
-
+          {/* CHEVK */}
           {error ? (
             <div className="mb-6 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-4 text-sm text-amber-800 shadow-sm">
               Firebase fallback active: {error}
